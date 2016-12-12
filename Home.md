@@ -2,7 +2,7 @@
 
 This article is a wiki about the stopwatch implemented using verilog HDL.
 
-_조영광_  
+_ChoYG_  
 whdlgp@gmail.com
 
 Seoultech  
