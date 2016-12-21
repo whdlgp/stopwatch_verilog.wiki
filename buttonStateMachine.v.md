@@ -1,7 +1,6 @@
 # BottonStateMachine
 
 ```verilog
-81 lines (66 sloc)  1.42 KB
 module buttonStateMachine
 (
 	input mclk,
