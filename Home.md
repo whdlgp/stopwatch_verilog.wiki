@@ -7,7 +7,9 @@ whdlgp@gmail.com
 
 Seoultech  
 
--[[평가 제출을 위한 보고서]]  
+## A summary diagram of the status of the stopwatch
+![](http://i.imgur.com/B7xNtIz.png)
+
 ## Main
 -[[watch.v]]  
 ## Modules  
@@ -21,3 +23,6 @@ Seoultech
 -[[timer.v]]  
 ### Button process  
 -[[buttonStateMachine.v]]  
+
+## etc(maybe report for school or other)
+-[[평가 제출을 위한 보고서]]  
