@@ -84,7 +84,7 @@ assign resetAll = rsDelayed2; //디바운싱 되서 모두 리셋 출력
 endmodule
 ```
 
-Originally, this module tried to determine both the RUN and STOP states, the RESET state of the timer module, and the lag-time state of the seg7Display module, but eventually it was later changed to determine each in the sub-module.  
+Originally, this module tried to determine both the RUN and STOP states, the RESET state of the timer module, and the lap time state of the seg7Display module, but eventually it was later changed to determine each in the sub-module.  
 
 Actually, only the RUN state and the STOP state are determined, and the other inputs (the first button and the second button) output the input as it is.  
 
